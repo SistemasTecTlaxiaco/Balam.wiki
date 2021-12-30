@@ -18,15 +18,10 @@
 ## [Catálogo de requisitos del sistema](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Cat%C3%A1logo-de-requisitos-del-sistema)
 
 > ## [Requisitos de almacenamiento de información](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Requisitos-de-almacenamiento-de-informaci%C3%B3n)
-
 > ## [Requisitos funcionales](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Requisitos-funcionales)
-
 > > ## [Diagramas de casos de uso](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Diagramas-de-casos-de-uso)
-
 > > ## [Definición de actores](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Definici%C3%B3n-de-actores)
-
 > > ## [Casos de uso del sistema](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Casos-de-uso-del-sistema)
-
 > ## [Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Requisitos-no-funcionales)
 
 ## [Matriz de rastreabilidad objetivos/requisitos](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
