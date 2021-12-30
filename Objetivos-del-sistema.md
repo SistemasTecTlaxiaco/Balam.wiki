@@ -1,1 +1,1 @@
-Esperando información 
+Gestionar la información de los lugares turísticos para el cuidado de las personas.
