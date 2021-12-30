@@ -1,33 +1,24 @@
 
 
+# INSTITUTO TECNOLOGICO DE TLAXIACO
 
-TECNOLOGICO NACIONAL DE MEXICO
-INSTITUTO TECNOLOGICO DE TLAXIACO 
+## FUNDAMENTOS DE INGENIERIA DEL SOFTWARE
+## Metodología para la Elicitación de Requisitos del proyecto: BALAM
 
+DOCENTE: JOSE ALFREDO ROMAN CRUZ
 
-TALLER DE BASE DE DATOS
-
-Práctica #3 
-“Manipulación de registros”
-
-DOCENTE: Perez Gracia Audel Rolando
-
-
-ESTUDIANTE: 
-Edwin Aldair Heras Cuevas--- 19620047
-
-
+ESTUDIANTES: 
+ EDWIN A. HERAS CUEVAS
+ IMANOL GARCÍA ZUÑIGA
+ ISRAEL NICOLÁS PÉREZ
+ UZIAS V. LÓPEZ GARCÍA
 
 CARRERA: INGENERIA EN SISTEMAS COMPUTACIONALES
 
+SEMESTRE: QUINTO GRUPO: 5US
+
+AGOSTO 2021 - ENERO 2022
+
+Heroica Ciudad de Tlaxiaco, Oaxaca, a 30 de diciembre del 2021
 
 
-
-SEMESTRE: 5º        GRUPO: 5US
-
-
-
-AGOSTO-ENERO 2021
-
-
-Heroica Ciudad de Tlaxiaco, Oaxaca, a 09 de octubre del 2021. 
