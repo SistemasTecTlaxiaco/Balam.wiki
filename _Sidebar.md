@@ -1,20 +1,20 @@
-## ## [Home](https://github.com/SistemasTecTlaxiaco/Balam/wiki)
+## [Home](https://github.com/SistemasTecTlaxiaco/Balam/wiki)
 
-## ## [Portada](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Portada)
+## [Portada](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Portada)
 
-## ## [Lista de cambios](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Lista-de-cambios)
+## [Lista de cambios](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Lista-de-cambios)
 
-## ## [Índice](https://github.com/SistemasTecTlaxiaco/Balam/wiki/%C3%8Dndice)
+## [Índice](https://github.com/SistemasTecTlaxiaco/Balam/wiki/%C3%8Dndice)
 
-## ## [Lista de tablas](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Lista-de-Tablas)
+## [Lista de tablas](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Lista-de-Tablas)
 
-## ## [Introducción](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Introducci%C3%B3n)
+## [Introducción](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Introducci%C3%B3n)
 
-## ## [Participantes en el proyecto](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Participantes-en-el-Proyecto)
+## [Participantes en el proyecto](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Participantes-en-el-Proyecto)
 
-## ## [Objetivos del sistema](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Objetivos-del-sistema)
+## [Objetivos del sistema](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Objetivos-del-sistema)
 
-## ## [Catálogo de requisitos del sistema](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Cat%C3%A1logo-de-requisitos-del-sistema)
+## [Catálogo de requisitos del sistema](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Cat%C3%A1logo-de-requisitos-del-sistema)
 
 ## [Requisitos de almacenamiento de información](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Requisitos-de-almacenamiento-de-informaci%C3%B3n)
 
