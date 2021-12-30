@@ -21,11 +21,11 @@
 
 > ## [Requisitos funcionales](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Requisitos-funcionales)
 
-> ## [Diagramas de casos de uso](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Diagramas-de-casos-de-uso)
+> > ## [Diagramas de casos de uso](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Diagramas-de-casos-de-uso)
 
-> ## [Definición de actores](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Definici%C3%B3n-de-actores)
+> > ## [Definición de actores](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Definici%C3%B3n-de-actores)
 
-> ## [Casos de uso del sistema](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Casos-de-uso-del-sistema)
+> > ## [Casos de uso del sistema](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Casos-de-uso-del-sistema)
 
 > ## [Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Requisitos-no-funcionales)
 
