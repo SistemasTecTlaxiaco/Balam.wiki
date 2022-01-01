@@ -1,1 +1,1 @@
-Gestionar la información de los lugares turísticos para el cuidado de las personas.
+Salvaguardar la integridad de los turistas, personas que visitan diferentes partes del estado de Oaxaca, dando a conocer las opiniones y experiencias, de personas que ya han visitado ciertos lugares del estado, incitando así la armonía, fomentando la seguridad social en Oaxaca.
