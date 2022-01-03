@@ -1,1 +1,3 @@
-![QWERWEQRQEWRQER](file:///C:/Users/Edwin%20H/Downloads/Captura%20de%20pantalla%202022-01-03%20112828.png)
+Matriz de Rastreabilidad
+
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/MatrizRastreabilidad.jpeg)
