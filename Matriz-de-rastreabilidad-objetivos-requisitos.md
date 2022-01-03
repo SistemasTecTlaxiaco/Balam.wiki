@@ -1,1 +1,1 @@
-Esperando información 
+![QWERWEQRQEWRQER](file:///C:/Users/Edwin%20H/Downloads/Captura%20de%20pantalla%202022-01-03%20112828.png)
