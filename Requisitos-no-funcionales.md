@@ -3,3 +3,5 @@
 * Se debe poder escribir y leer los comentarios.
 * Debe cumplir con las reglas de seguridad para el usuario.
 * Debe de haber un seguimiento del comentario
+
+![image](https://user-images.githubusercontent.com/80060944/147953405-cfc35854-17ed-42b5-aae5-584a05b47f3d.png)
