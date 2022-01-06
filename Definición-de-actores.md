@@ -6,6 +6,7 @@
 
 *Ilustración 7 Usuario*
 ![image](https://user-images.githubusercontent.com/80060944/147953199-fc556295-b913-47e9-9a80-9a049aad11bb.png)
+
 *Ilustración 7.1 Información de Usuario*
- ![image](https://user-images.githubusercontent.com/80060944/147953309-594f5b8a-2b00-472c-aff9-d3f4493e2eaf.png)
+![image](https://user-images.githubusercontent.com/80060944/147953309-594f5b8a-2b00-472c-aff9-d3f4493e2eaf.png)
 
