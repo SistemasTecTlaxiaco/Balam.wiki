@@ -4,6 +4,10 @@ Casos de Uso del sistema
 ![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/modeloUso.png)
 
 *Ilustración 8 Caso de Uso del sistema*
+
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/CasoUso.png)
+
+*Ilustración 9 Diagrama de Casos de Uso*
 ___
 
 
