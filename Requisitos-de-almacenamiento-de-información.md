@@ -12,12 +12,12 @@
 
 ![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RI1.png)
 
-**Ilustración 3.1 Requisitos de almacenamiento de información**
+*Ilustración 3.1 Requisitos de almacenamiento de información*
 
 ![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RI2.png)
 
-**Ilustración 3.2 Requisitos de almacenamiento de información**
+**Ilustración 3.2 Requisitos de almacenamiento de información*
 
 ![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RI3.png)
 
-**Ilustración 3.3 Requisitos de almacenamiento de información**
+*Ilustración 3.3 Requisitos de almacenamiento de información*
