@@ -5,12 +5,22 @@ Salvaguardar la integridad de los turistas, personas que visitan diferentes part
 
 *Ilustración 1 Objetivos*
 
-https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/OBJ1.png
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/OBJ1.png)
 
-**
+*Ilustración 2 Objetivos*
 
-https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/OBJ2.png
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/OBJ2.png)
 
-**
+*Ilustración 3 Objetivos*
 
-https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/OBJ3.png?raw=true
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/OBJ3.png)
+
+*Ilustración 4 Objetivos*
+
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/OBJ4.png)
+
+*Ilustración 5 Objetivos*
+
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/OBJ5.png)
+
+*Ilustración 6 Objetivos*
