@@ -1,4 +1,4 @@
 
-![image](https://user-images.githubusercontent.com/80060944/147952698-50f6f937-9a22-4d6e-a7b3-29261fcb8d45.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/CasoUso.png)
 
-*Ilustración 5 Diagrama de casos de uso*
+*Ilustración 5 Diagrama de casos de uso del Subsistema gestión de funciones*
