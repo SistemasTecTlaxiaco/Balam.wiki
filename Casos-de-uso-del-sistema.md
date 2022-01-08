@@ -7,7 +7,7 @@ Casos de Uso del sistema
 
 ![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/CasoUso.png)
 
-*Ilustración 9 Diagrama de Casos de Uso*
+*Ilustración 9 Diagrama de Casos de uso del subsistema Gestión de Funcionamiento*
 ___
 
 
