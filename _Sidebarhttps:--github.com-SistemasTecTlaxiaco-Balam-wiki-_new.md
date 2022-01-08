@@ -2,8 +2,6 @@
 
 ## [Portada](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Portada)
 
-## [Lista de cambios](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Lista-de-cambios)
-
 ## [Índice](https://github.com/SistemasTecTlaxiaco/Balam/wiki/%C3%8Dndice)
 
 ## [Lista de tablas](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Lista-de-Tablas)
