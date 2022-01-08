@@ -8,3 +8,23 @@
 ![image](https://user-images.githubusercontent.com/80060944/147951467-d4257234-12c9-4822-afd4-6fd155bc182f.png)
 
 *Ilustración 4 Requisitos funcionales*
+
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF1.png)
+
+*Ilustración 4.1 Requisitos funcionales*
+
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF2.png)
+
+*Ilustración 4.2 Requisitos funcionales*
+
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF3.png)
+
+*Ilustración 4.3 Requisitos funcionales*
+
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF4.png)
+
+*Ilustración 4.4 Requisitos funcionales*
+
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF5.png)
+
+*Ilustración 4.5 Requisitos funcionales*
