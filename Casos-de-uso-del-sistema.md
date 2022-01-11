@@ -27,3 +27,5 @@ ___
 ![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF-5.png)
 
 *Ilustración 8.5 Caso de uso del sistema/RF5*
+
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF-1-.png)
