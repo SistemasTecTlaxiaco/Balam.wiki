@@ -9,22 +9,22 @@
 
 *Ilustración 9 Requisitos no funcionales*
 
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RNF1.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/RNF1.png)
 
 *Ilustración 9.1 Requisitos no funcionales*
 
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RNF2.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/RNF2.png)
 
 *Ilustración 9.2 Requisitos no funcionales*
 
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RNF3.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/RNF3.png)
 
 *Ilustración 9.3 Requisitos no funcionales*
 
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RNF4.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/RNF4.png)
 
 *Ilustración 9.4 Requisitos no funcionales*
 
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RNF5.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/RNF5.png)
 
 *Ilustración 9.5 Requisitos no funcionales*
