@@ -9,11 +9,11 @@
 
 *Ilustración 4 Requisitos funcionales*
 
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF1.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/RF1.png)
 
 *Ilustración 4.1 Requisitos funcionales*
 
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF2.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/RF2.png)
 
 *Ilustración 4.2 Requisitos funcionales*
 
