@@ -1,18 +1,18 @@
 Casos de Uso del sistema
 
 
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/modeloUso.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/modeloUso.png)
 
 *Ilustración 8 Caso de Uso del sistema*
 
 ___
 
 
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF-1-.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/RF-1-.png)
 
 *Ilustración 8.1 Caso de uso del sistema/RF1*
 
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/main/wiki_images/RF-2-.png)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/RF-2-.png)
 
 *Ilustración 8.2 Caso de uso del sistema/RF2*
 
