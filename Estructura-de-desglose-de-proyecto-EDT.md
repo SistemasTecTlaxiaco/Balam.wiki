@@ -1,7 +1,7 @@
 Procedimiento
 Para iniciar con nuestro EDT primero debemos crear un diagrama el la cual en la primera
 rama se llamará Inicio y contara con los elementos que se muestran en la imagen.
-[insertar imagen]
+![imagen 1](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/Estructura%20de%20desglose%20de%20proyecto%20EDT/img56.jpg)
 
 Para la siguiente ramificación la llamaremos Planeación y se contemplara con el
 Sprint 0
