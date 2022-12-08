@@ -22,6 +22,7 @@ es por esto que contar con una Plantilla puede ser gran ayuda, y representar la
 diferencia entre un proyecto finalizado dentro de presupuesto, frente a uno que omita
 actividades clave y que incurra en sobrecoste. Es por ello que tomando en cuenta el
 sitio PMOinformatica nos basamos en el sueldo con esta platilla. 
+![tabla](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/Smart-sheet/Practica.SmartSheet_page-0008.jpg)
 
 
 
