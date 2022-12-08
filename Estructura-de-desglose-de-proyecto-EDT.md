@@ -5,7 +5,7 @@ rama se llamará Inicio y contara con los elementos que se muestran en la imagen
 
 Para la siguiente ramificación la llamaremos Planeación y se contemplara con el
 Sprint 0
-[insertar imagen]
+![imagen 2](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/Estructura%20de%20desglose%20de%20proyecto%20EDT/img57.jpg)
 
 Para la tercera rama llamada Ejecución debemos plantear el desarrollo de las
 actividades que se llevaran a cabo en cada uno de los Sprints que se crearón.
