@@ -23,3 +23,10 @@
 > ## [Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Requisitos-no-funcionales)
 
 ## [Matriz de rastreabilidad objetivos/requisitos](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
+
+## [Estructura de desglose de proyecto EDT](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Estructura-de-desglose-de-proyecto-EDT)
+## [Plan de calidad](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Plan-de-calidad)
+## [Métricas de SonarQube](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Metricas-de-SonarQube)
+## [Test Case (Test Rail)](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Test-Case-(Test-Rail))
+## [Costos de desarrollo del proyecto](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Costos-de-desarrollo-del-proyecto)
+## [Complejidad ciclomatica](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Complejidad-ciclomatica)
