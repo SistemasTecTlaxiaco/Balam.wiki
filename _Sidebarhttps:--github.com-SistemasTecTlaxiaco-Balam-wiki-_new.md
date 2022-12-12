@@ -38,3 +38,7 @@
 > [Diseño](https://github.com/SistemasTecTlaxiaco/Balam/wiki/DIse%C3%B1o),
 > [Codificación](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Codificacion),
 > [Pruebas](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Pruebas)
+
+***
+
+## [Anexos](https://github.com/SistemasTecTlaxiaco/Balam/wiki/anexos)
