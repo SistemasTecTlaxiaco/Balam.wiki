@@ -31,3 +31,7 @@
 > > ## [Test Case (Test Rail)](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Test-Case-(Test-Rail))
 > > ## [Costos de desarrollo del proyecto](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Costos-de-desarrollo-del-proyecto)
 > > ## [Complejidad ciclomatica](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Complejidad-ciclomatica)
+
+***
+
+## [Sprint 1](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Sprint-1)
