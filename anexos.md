@@ -98,9 +98,9 @@ tribunales de la ciudad de Heroica ciudad de Tlaxiaco, México.
 # ACTA DE REUNIÓN 
 
 ![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
-![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0002.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0003.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0004.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0005.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0006.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0007.jpg)
