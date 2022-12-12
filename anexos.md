@@ -97,25 +97,10 @@ tribunales de la ciudad de Heroica ciudad de Tlaxiaco, México.
 
 # ACTA DE REUNIÓN 
 
-HOJA DE CONTROL
-
-REGISTRO DE CAMBIOS
-
-CONTROL DE DISTRIBUCIÓN
-
-LISTA DE CONVOCADOS 
-
-AGENDA DE LA REUNIÓN
-ORDEN DEL DÍA
-
-OBJETIVOS PRINCIPALES
-
-DESARROLLO DE LA REUNIÓN
-
-ACUERDOS Y TAREAS
-
-REGISTRO HISTÓRICO DE ACUERDOS
-
-PUNTOS PENDIENTES
-
-PRÓXIMAS REUNIONES 
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Balam/blob/imagenes/wiki_images/contratos/0001.jpg)
