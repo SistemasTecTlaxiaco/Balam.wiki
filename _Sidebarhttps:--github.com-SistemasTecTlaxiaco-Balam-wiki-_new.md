@@ -40,5 +40,6 @@
 > [Pruebas](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Pruebas)
 
 ***
-
+## [Conclusion](https://github.com/SistemasTecTlaxiaco/Balam/wiki/conclusion)
 ## [Anexos](https://github.com/SistemasTecTlaxiaco/Balam/wiki/anexos)
+## [Acronimos](https://github.com/SistemasTecTlaxiaco/Balam/wiki/Acronimos)
