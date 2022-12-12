@@ -1,4 +1,5 @@
 CONTRATO DE DESARROLLO DE SOFTWARE
+
 En relación a la prestación de servicios de desarrollo de software, se encuentra por una parte
 BALAM S.A. quien será denominado en adelante como “El desarrollador” y por otra parte
 Ignacio García López poseedor del número de identidad GALI880326 quien de ahora en
