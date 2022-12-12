@@ -1,4 +1,4 @@
-CONTRATO DE DESARROLLO DE SOFTWARE
+# CONTRATO DE DESARROLLO DE SOFTWARE
 
 En relación a la prestación de servicios de desarrollo de software, se encuentra por una parte
 BALAM S.A. quien será denominado en adelante como “El desarrollador” y por otra parte
@@ -93,3 +93,29 @@ descritos tendrá una penalización del pago de alguna cuota extra.
 19.- Las partes acuerdan que en caso de se presentara algún inconveniente relacionado con
 la interpretación de algunos de los estatutos descritos anteriormente deberán dirigirse a los
 tribunales de la ciudad de Heroica ciudad de Tlaxiaco, México.
+
+
+# ACTA DE REUNIÓN 
+
+HOJA DE CONTROL
+
+REGISTRO DE CAMBIOS
+
+CONTROL DE DISTRIBUCIÓN
+
+LISTA DE CONVOCADOS 
+
+AGENDA DE LA REUNIÓN
+ORDEN DEL DÍA
+
+OBJETIVOS PRINCIPALES
+
+DESARROLLO DE LA REUNIÓN
+
+ACUERDOS Y TAREAS
+
+REGISTRO HISTÓRICO DE ACUERDOS
+
+PUNTOS PENDIENTES
+
+PRÓXIMAS REUNIONES 
